@@ -1,0 +1,240 @@
+:root {
+  font-family: Tahoma, Arial, "MS Sans Serif", sans-serif;
+  color: #1f2f44;
+}
+
+* {
+  box-sizing: border-box;
+  image-rendering: pixelated;
+}
+
+body {
+  margin: 0;
+}
+
+.desktop-bg {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 20% 10%, #e7f3ff 0%, #9fbee3 55%, #4a6f98 100%);
+  padding: 20px;
+}
+
+.signin-window {
+  width: min(560px, 100%);
+  border: 2px solid #254c79;
+  background: #ece9d8;
+  box-shadow: 0 0 0 2px #fff, 6px 6px 0 #2b4f77;
+}
+
+.window-titlebar {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, #3a6ea5 0%, #2f5e91 100%);
+  padding: 0 8px;
+  color: #fff;
+  border-bottom: 2px solid #244768;
+}
+
+.title-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.msn-orb {
+  color: #a4f95c;
+  font-size: 12px;
+}
+
+.window-titlebar h1 {
+  font-size: 12px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.title-close {
+  width: 22px;
+  height: 20px;
+  border: 1px solid #1f3b57;
+  background: linear-gradient(180deg, #fdc3c3 0%, #d87b7b 100%);
+  color: #5b1010;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.window-body {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 14px;
+  padding: 12px;
+  border-top: 1px solid #fff;
+}
+
+.brand-panel {
+  border: 1px solid #9db1c4;
+  background: linear-gradient(180deg, #f8fcff 0%, #d9e6f3 100%);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.butterfly-logo {
+  position: relative;
+  width: 56px;
+  height: 42px;
+  margin-bottom: 8px;
+}
+
+.wing {
+  position: absolute;
+  width: 30px;
+  height: 26px;
+  border: 2px solid #4b6988;
+  border-radius: 60% 40% 60% 40%;
+}
+
+.wing-green {
+  left: 0;
+  top: 8px;
+  background: linear-gradient(180deg, #b9f075 0%, #64b12b 100%);
+}
+
+.wing-blue {
+  right: 0;
+  top: 0;
+  background: linear-gradient(180deg, #8bc2ff 0%, #3e76b8 100%);
+}
+
+.brand-text {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  color: #2a507a;
+}
+
+.brand-subtext {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #3f5974;
+  line-height: 1.3;
+}
+
+.form-panel {
+  padding-right: 2px;
+}
+
+.welcome-text {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field-label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.field-input {
+  display: block;
+  width: 100%;
+  border: 2px solid #7f9db9;
+  background: #fff;
+  font-size: 13px;
+  padding: 5px 6px;
+  margin-bottom: 8px;
+}
+
+.select-input {
+  height: 30px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin: 6px 0 8px;
+}
+
+.link-row a {
+  color: #1a4d84;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.footer-row {
+  border-top: 2px solid #b7c4d2;
+  background: #d9e4f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+}
+
+.status-strip {
+  font-size: 12px;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2fc73c;
+  box-shadow: 0 0 0 1px #35753b;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.msn-button {
+  min-width: 86px;
+  border: 2px solid #7a8da3;
+  border-right-color: #3e556e;
+  border-bottom-color: #3e556e;
+  background: linear-gradient(180deg, #fbfcff 0%, #cfdceb 100%);
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.msn-button.primary {
+  border-color: #4a6d92;
+  border-right-color: #2e4560;
+  border-bottom-color: #2e4560;
+  background: linear-gradient(180deg, #fff6bc 0%, #f2d370 100%);
+}
+
+@media (max-width: 580px) {
+  .window-body {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-panel {
+    display: none;
+  }
+
+  .footer-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button-row {
+    justify-content: flex-end;
+  }
+}
